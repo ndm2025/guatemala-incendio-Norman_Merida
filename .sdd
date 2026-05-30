@@ -1,0 +1,31 @@
+# Spec-Driven Development (SDD) - INITIALIZED
+
+**Artifact Store**: Engram (persistent memory)
+**Project**: incendios - Guatemala Wildfire Prediction System
+**Initialized**: 2026-02-27
+
+## SDD Commands Available
+
+| Command | Description |
+|---------|-------------|
+| `/sdd:explore <topic>` | Investigate idea (no files created) |
+| `/sdd:new <name>` | Start new change (creates proposal) |
+| `/sdd:continue [name]` | Create next artifact in chain |
+| `/sdd:ff [name]` | Fast-forward: create all planning artifacts |
+| `/sdd:apply [name]` | Implement tasks |
+| `/sdd:verify [name]` | Validate implementation |
+| `/sdd:archive [name]` | Sync specs + archive change |
+
+## Project Context
+
+- **Tech Stack**: PyTorch, Transformers, Unsloth, Qwen3-VL, FastAPI, Streamlit
+- **Architecture**: ML pipeline → LLM fine-tuning → API → Dashboard
+- **Current Phase**: Phase 1 (~50% complete) - Data acquisition
+- **Remote**: https://github.com/rortizs/Train-LLM---Guatemala-Fire-Detection-Prediction---MVP.git
+
+## Notes
+
+- All SDD artifacts stored in Engram memory system (not file-based)
+- Use `mem_search` to find past decisions, proposals, specs
+- Project follows 9-phase plan documented in Docs/PLAN.md
+- SDD rules and context saved to Engram under topics: sdd/project-context, sdd/rules
